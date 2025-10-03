@@ -1,0 +1,67 @@
+
+body {
+background-color: #1c1c1c;
+
+
+}
+
+
+
+#nav{
+display: flex;
+justify-content: center;
+
+
+}
+
+
+#nav a {
+padding: 6px;
+color: black;
+
+}
+
+h1{
+color: #f5b32f;
+
+display: flex;
+justify-content: center;
+}
+
+.laptop {
+
+display: flex;
+justify-content: center;
+height: 325px;
+
+}
+
+p{
+color: white;
+display: flex;
+font-size: 20px;
+justify-content: center;
+font-family: Montserrat;
+text-align: center;
+}
+
+h2 {
+color: #f5b32f;
+display: flex;
+justify-content: center;
+
+}
+
+.code-language {
+display: flex;
+justify-content: center;
+
+    height: 325px;
+
+}
+
+.work-station{
+display: flex;
+justify-content: center;
+height: 325px;
+}
